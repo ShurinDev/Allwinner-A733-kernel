@@ -69,7 +69,7 @@ index 8a88ba9..7bbe247 100644
 +			KERNELSOURCE="https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
 +		fi
 +
-+		KERNELBRANCH="tag:v6.18.67"
++		KERNELBRANCH="branch:linux-6.18.y"
 +		KERNEL_USE_GCC='> 8.0'
 +		LINUXCONFIG="linux-sun60iw2-next"
 +
